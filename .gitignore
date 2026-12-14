@@ -1,0 +1,38 @@
+# secrets & local env
+.env
+.env.*
+!.env.example
+
+# deps
+node_modules/
+vendor/
+.venv/
+__pycache__/
+
+# build artifacts & output
+dist/
+build/
+.next/
+out/
+
+# Next.js
+next-env.d.ts
+
+# Vercel
+.vercel
+
+# logs & local db
+*.log
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local asset folders
+f/
+v/
+t/
+*.tsbuildinfo
